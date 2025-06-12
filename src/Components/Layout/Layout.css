@@ -1,0 +1,20 @@
+.theme{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(8,0,58,0.4),rgba(8,0,58,0.5)),url('../../assets/Theme-flight.jpg');
+    background-size: cover;
+    position:relative;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.theme::after {
+  content: '';
+  position:absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, #3d3c66 100%);
+}

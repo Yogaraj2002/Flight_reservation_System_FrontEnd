@@ -1,0 +1,148 @@
+.slider-container{
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #3d3c66;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+}
+.carousel{
+    display: flex;
+    overflow-x:auto;
+    scroll-snap-type: x mandatory;
+    gap:20px;
+    padding: 20px;
+    scrollbar-width: none;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.carousel-card{
+    scroll-snap-align: center;
+    flex: 0 0 auto;
+    width: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+    box-shadow: 10px 10px 15px rgba(0,0,0,0.7);
+    cursor: pointer;
+    background: #000;
+    text-shadow: 0 0 10px rgba(241, 240, 240, 1);
+}
+.carousel-card:hover{
+    transform: scale(1.05);
+      text-shadow: 0 0 10px rgba(241, 240, 240, 1);
+}
+.carousel-card img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+.card-overlay{
+    position:absolute;
+    bottom: 0;
+    width:100%;
+    background: linear-gradient(to top,rgba(0,0,0,1),transparent);
+    color: red;
+    text-shadow: 0 0 10px rgba(241, 240, 240, 1);
+    text-align:center;
+    padding: 10px;
+}
+.card-overlay h3{
+    margin: o;
+    font-size: 1.3em;
+    text-shadow: 0 0 10px rgba(11, 11, 11, 1);
+}
+.card-description{
+    max-height: 0;
+    text-shadow: 0 0 10px rgba(11, 11, 11, 1);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.7s ease;
+}
+.card-description.show{
+    max-height: 300px;
+    opacity: 1;
+    transform: translateY(0);
+}
+.card-description p{
+    font-size: 0.9em;
+    margin: 10px 0 600px;
+    color:white;
+}
+.nav-button{
+    font-size: 28px;
+    background: #1e1e2f;
+    color:#fff;
+    border: none;
+    border-radius: 50%;
+    width: 80px;
+    height: 50px;
+    cursor: pointer;
+    margin: 0 10px;
+    position: relative;
+    z-index: 2;
+    box-shadow:  0 4px 15px rgba(255,255,255,0.1);
+    transition: transform 0.2 ease;
+}
+.nav-button:hover{
+    transform: scale(1.15);
+}
+.glow-left{
+    box-shadow: 0 0 15px rgba(0,255,255,0.6),0 0 25px rgba(0,255,255,0.4);
+}
+.glow-right{
+    box-shadow: 0 0 15px rgba(0,255,255,0.6),0 0 25px rgba(0,255,255,0.4);
+}
+
+.plan-container{
+    min-height: 50vh;
+    background: #3d3c66;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.plan-subcont{
+    margin:0 3rem;
+    padding: 2rem 2.5rem;
+    font-family: "Segoe UI",sans-serif;
+    text-align: center;
+}
+.plan-title{
+     font-size: 3rem;
+     color:#00d4ff;
+     text-shadow: 0 0 10px rgba(0,191,255,0.7);
+     margin-bottom: 1.5rem;
+}
+.plan-subtitle{
+    font-size: 2.2rem;
+    color:#ffffff;
+    text-shadow: 0 0 10px rgba(11, 11, 11, 1);
+    margin-bottom: 1.5rem;
+}
+.plan-desc{
+    font-size: 1.05rem;
+    color:#fbf5f5;
+    text-shadow: 0 0 10px rgba(11, 11, 11, 1);
+    line-height: 1.8;
+}
+.plan-title1{
+     font-size: 3rem;
+     text-align: center;
+    padding: 0 2.5rem 6rem 0;
+     color:#00d4ff;
+     text-shadow: 0 0 10px rgba(0,191,255,0.7);
+      background: #3d3c66;
+}
+.card-description strong{
+    font-size: 1.3rem;
+}
+.card-description p{
+    font-size: 1.1rem;
+    line-height: 1.3;
+}

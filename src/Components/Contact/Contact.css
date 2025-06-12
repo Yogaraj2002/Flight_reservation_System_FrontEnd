@@ -1,0 +1,92 @@
+.contact_page{
+    min-height: 80vh;
+   background:#3d3c66;
+}
+
+.contact{
+   margin:0 10% 0 10%;
+   padding-bottom: 0px;
+    max-width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.contact-col{
+    flex-basis: 45%;
+    color:#676767;
+}
+
+.contact-col h3{
+    color:#00d4ff;
+    text-shadow: 0 0 10px rgba(0,191,255,0.7);
+    font-weight: 500;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.contact-col h3 img{
+    width: 35px;
+    margin-left: 10px;
+}
+.contact-col p{
+    color: white;
+    text-shadow: 0 0 10px rgba(11, 11, 11, 1);
+    max-width: 450px;
+    list-style: 0.3;
+}
+.contact-col ul li{
+    color: white;
+    display: flex;
+    align-items: center;
+    margin:20px 0;
+}
+.contact-col ul li img{
+    width:25px;
+    margin-right: 10px;
+}
+.contact form input, .contact form textarea{
+ 
+    display: flex;
+    width: 100%;
+    background: #EBECFE;
+    padding:15px;
+    border:0;
+    outline:0;
+    margin-bottom: 15px;
+    margin-top:5px;
+    resize: none;
+}
+.contact-col span{
+    display: block;
+    margin:20px 0;
+}
+@media(max-width:700px){
+    .contact{
+
+        display: block;
+    }
+    .contact-col{
+        padding:20px;
+    }
+}
+.dark-btn{
+    background: #3458ba;
+    color: white;
+    transition: 0.8s;
+    margin-top: 20px;
+}
+.dark-btn:hover{
+    background:#0c3090;
+    color:#00d4ff;
+    text-shadow: 0 0 10px rgba(0,191,255,0.7);
+    transform: scale(1.02);
+    text-shadow:0 0 30px #EBECFE;
+}
+.contact-col label{
+    color:#00d4ff;
+    font-size: 1.3rem;
+    line-height: 2;
+    text-shadow: 0 0 10px rgba(0,191,255,0.7);
+    
+}
