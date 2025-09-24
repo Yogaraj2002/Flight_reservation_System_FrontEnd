@@ -21,7 +21,6 @@
     line-height: 1.4;
     animation: fadeSlideInText 2.5s ease-out forwards;
     opacity: 0;
-
 }
 @keyframes fadeSlideIn{
     0%{
@@ -145,22 +144,21 @@
 
 @media (max-width: 768px) {
 
-      .theme {
+.theme {
         padding: 40px 20px;
         text-align: center;
     }
-
-    .theme-text h1 {
+.theme-text h1 {
         font-size: 2rem;
         margin-top: 60px;
     }
 
-    .theme-text p {
+.theme-text p {
         font-size: 1rem;
         margin-top: 30px;
     }
 
-    .theme_btn {
+.theme_btn {
         font-size: 16px;
         padding: 10px 20px;
         margin-top: 40px;
@@ -168,14 +166,11 @@
         align-items: center;
         justify-content: center;
     }
-
-    .theme_btn .arrow {
+.theme_btn .arrow {
         width: 28px;
         height: 24px;
     }
-
 }
-
 @media (max-width: 480px) {
     .theme-text h1 {
         font-size: 1.6rem;

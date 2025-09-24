@@ -3,7 +3,7 @@ import './CustomerNavbar.css';
 import nav_logo from '../../assets/nav-logo.png'
 import { Link } from 'react-router-dom';
 import{Menu,X} from 'lucide-react'
-import search_icon from '../../assets/search.png'
+
 
 
 
@@ -19,18 +19,10 @@ const CustomerNavbar = () => {
       <div className="logo-section">
         <img src={nav_logo} alt="Logo" className="logo-image" />
       </div>
-          <div className="search-input-wrapper search-bar">
-            <img src={search_icon} alt="Search" className="search-icon" />
-            <input
-              type="text"
-              placeholder="Search flights..."
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-            />
-          </div>
+          
+        
        <ul className="navbar-links">
-        <li className="search-bar">
-        </li>
+
         <li className="li-hover">
        <Link to="/">Home</Link>
         </li>

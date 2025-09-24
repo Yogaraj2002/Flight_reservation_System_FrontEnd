@@ -1,5 +1,5 @@
 import React from 'react';
-import Navbar from '../Navbar/Navbar';
+
 import './Layout.css';
 import Theme from '../Theme';
 import { Route, Routes } from 'react-router-dom';
@@ -7,17 +7,24 @@ import User from '../UserComponents/User/User';
 import Admin_Login from './../UserComponents/Admin/Admin_Login'
 import Customer_Login from './../UserComponents/Customer/Customer_Login/Customer_Login'
 import Customer_Signup from './../UserComponents/Customer/Customer_Signup/Customer_Signup';
+import AdminDashboard from './../UserComponents/Admin/AdminDashboard';
+import MyBookings from '../UserComponents/Customer/Customer_Login/MyBookings';
+import FlightBookingForm from '../UserComponents/Customer/Customer_Login/FlightBookingForm';
 
 const Layout = () => {
   return (
     <div className='theme container'> 
-    <Navbar/>
+    
       <Routes>
       <Route path="/" element={<Theme/>}/>
         <Route path="/User" element={<User/>}/>
-         <Route path='/Admin_Login' element={<Admin_Login/>}/>
-               <Route path='/Customer_Login' element={<Customer_Login/>}/>
-                <Route path="/Customer_signup" element={<Customer_Signup />} />
+         <Route path='/admin-login' element={<Admin_Login/>}/>
+               <Route path='/customer-login' element={<Customer_Login/>}/>
+                 <Route path="/flight-booking" element={<FlightBookingForm/>} />
+                 <Route path="/my-bookings" element={<MyBookings/>} />
+                    
+                <Route path="/customer-signup" element={<Customer_Signup/>} />
+                 <Route path="/admin-dashboard" element={<AdminDashboard/>} />
     </Routes>
   
     </div>

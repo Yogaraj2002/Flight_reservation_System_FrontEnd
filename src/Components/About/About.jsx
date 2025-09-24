@@ -1,7 +1,6 @@
 import React from 'react'
 import './About.css'
-import Contact from '../Contact/Contact'
-import Country_Slider from '../Country_Slider/Country_Slider'
+
 const About = () => {
   return (
   <div className='contact-container'>

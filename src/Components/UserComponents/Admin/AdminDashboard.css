@@ -1,0 +1,473 @@
+/* Base Styles */
+.admin-dashboard {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin-top: 150px; 
+    max-width: 900px;
+    padding: 20px;
+    min-height: calc(100vh - 70px);
+    background-color: #f5f7fa;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.logout-btn {
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #ff6b81;
+    transform: translateY(-2px);
+}
+
+.admin-nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.admin-nav button {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.admin-nav button:hover {
+    background-color: #f0f2f5;
+    transform: translateY(-2px);
+}
+
+.admin-nav button.active {
+    background-color: #1e3c72;
+    color: white;
+    border-color: #1e3c72;
+}
+
+.admin-content {
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    animation: slideUp 0.4s ease-out;
+}
+
+/* Tables */
+.customers-table-container,
+.bookings-table-container,
+.flights-table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #444;
+    position: sticky;
+    top: 0;
+}
+
+tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Status Indicators */
+.status-confirmed {
+    color: #2ecc71;
+    font-weight: 500;
+}
+
+.status-cancelled {
+    color: #e74c3c;
+    font-weight: 500;
+}
+
+.status-pending {
+    color: #f39c12;
+    font-weight: 500;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.view-btn, .edit-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.view-btn:hover, .edit-btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+}
+
+.cancel-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #c0392b;
+    transform: translateY(-1px);
+}
+
+.pdf-btn {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pdf-btn:hover {
+    background-color: #219653;
+    transform: translateY(-1px);
+}
+
+.pdf-btn:disabled {
+    background-color: #95a5a6;
+    cursor: not-allowed;
+}
+
+.back-btn {
+    background-color: #7f8c8d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #95a5a6;
+    transform: translateY(-1px);
+}
+
+/* Modal */
+.edit-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    animation: slideUp 0.3s ease-out;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.booking-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #555;
+}
+
+.detail-value {
+    text-align: right;
+}
+
+/* Loading and Error States */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #c62828;
+    animation: shake 0.5s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { 
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+}
+
+/* Responsive Styles - Optimized */
+@media (max-width: 1200px) {
+    .admin-header h1 {
+        font-size: 1.6rem;
+    }
+    
+    table {
+        min-width: 700px;
+    }
+}
+
+@media (max-width: 992px) {
+    .admin-dashboard {
+        margin-top: 130px;
+        max-width: 600px;
+    }
+    
+    .admin-header {
+        padding: 18px;
+    }
+    
+    .admin-header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .admin-content {
+        padding: 20px;
+    }
+    
+    th, td {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-dashboard {
+        margin-top: 100px;
+        max-width: 400px;
+        padding: 15px;
+    }
+    
+    .admin-header {
+        flex-direction: row;
+        align-items: center;
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    .admin-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .admin-nav {
+        flex-wrap: wrap;
+        gap: 8px;
+        overflow-x: visible;
+    }
+    
+    .admin-nav button {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .action-buttons {
+        flex-direction: row;
+        gap: 6px;
+    }
+    
+    .view-btn, 
+    .edit-btn, 
+    .cancel-btn, 
+    .pdf-btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .modal-content {
+        width: 85%;
+    }
+}
+
+@media (max-width: 576px) {
+    .admin-dashboard {
+        margin-top: 80px;
+        padding: 12px;
+    }
+    
+    .admin-header {
+        flex-direction: column;
+        padding: 12px;
+    }
+    
+    .admin-header h1 {
+        font-size: 1.3rem;
+        margin-bottom: 8px;
+    }
+    
+    .logout-btn {
+        align-self: flex-end;
+    }
+    
+    .admin-nav {
+        gap: 6px;
+    }
+    
+    .admin-nav button {
+        padding: 7px 12px;
+        font-size: 0.85rem;
+    }
+    
+    .admin-content {
+        padding: 15px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .modal-content {
+        width: 90%;
+        padding: 15px;
+    }
+    
+    .detail-row {
+        flex-direction: column;
+        gap: 3px;
+    }
+    
+    .detail-value {
+        text-align: left;
+    }
+}
+
+@media (max-width: 400px) {
+    .admin-dashboard {
+        margin-top: 70px;
+        padding: 10px;
+    }
+    
+    .admin-header {
+        padding: 10px;
+    }
+    
+    .admin-header h1 {
+        font-size: 1.2rem;
+    }
+    
+    .logout-btn {
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .admin-nav button {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .admin-content {
+        padding: 12px;
+    }
+    
+    .modal-content {
+        width: 95%;
+        padding: 12px;
+    }
+}

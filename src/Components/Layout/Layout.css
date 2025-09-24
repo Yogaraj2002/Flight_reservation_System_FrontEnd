@@ -1,20 +1,54 @@
-.theme{
+.theme {
     width: 100%;
     min-height: 100vh;
-    background: linear-gradient(rgba(8,0,58,0.4),rgba(8,0,58,0.5)),url('../../assets/Theme-flight.jpg');
+    background: linear-gradient(rgba(8,0,58,0.4),rgba(8,0,58,0.5)), url('../../assets/Theme-flight.jpg');
+    padding-bottom: 100px;
     background-size: cover;
-    position:relative;
+    position: relative;
     background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
+    /* Add z-index to establish stacking context */
+    z-index: 1;
 }
+
 .theme::after {
   content: '';
-  position:absolute;
+  position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
   height: 150px;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, #3d3c66 100%);
+  /* Add pointer-events: none to allow clicks through */
+  pointer-events: none;
+  /* Ensure it stays behind content */
+  z-index: -1;
+}
+
+/* Make sure all interactive elements are above the gradient */
+.theme .container {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+    .theme {
+      min-height: 100vh;
+      padding-bottom: 80px;
+    }
+    .theme::after {
+      height: 100px;
+    }
+}
+
+@media (max-width: 576px) {
+    .theme {
+      min-height: 100vh;
+      padding-bottom: 60px;
+    }
+    .theme::after {
+      height: 80px;
+    }
 }

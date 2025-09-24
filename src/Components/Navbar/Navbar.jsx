@@ -14,7 +14,7 @@ const Navbar = () => {
     })
   },[]);
 
-  const [searchTerm, setSearchTerm] = useState('');
+  
   const [sidebarOpen, setSidebarOpen] = useState(false); 
 
   const toggleSidebar = () => setSidebarOpen(!sidebarOpen);
@@ -24,15 +24,7 @@ const Navbar = () => {
       <div className="logo-section">
         <img src={nav_logo} alt="Logo" className="logo-image" />
       </div>
-          <div className="search-input-wrapper search-bar">
-            <img src={search_icon} alt="Search" className="search-icon" />
-            <input
-              type="text"
-              placeholder="Search flights..."
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-            />
-          </div>
+          
        <ul className="navbar-links">
         <li className="search-bar">
         </li>

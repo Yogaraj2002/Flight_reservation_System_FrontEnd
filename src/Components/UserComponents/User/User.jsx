@@ -10,9 +10,9 @@ function User() {
     <div className='user-container'>
       <h1 className='user-title'>User Options</h1>
       <div className='link-group'>
-       <Link to="/Admin_Login" className='a-b user-link'>Admin Login</Link>
-        <Link to="/Customer_Login" className='a-b user-link'>Customer Login</Link>
-        <Link to="/Customer_signup" className='a-b user-link'>Customer Signup</Link>
+       <Link to="/admin-login" className='a-b user-link'>Admin Login</Link>
+        <Link to="/customer-login" className='a-b user-link'>Customer Login</Link>
+        <Link to="/customer-signup" className='a-b user-link'>Customer Signup</Link>
 
       </div>
       
